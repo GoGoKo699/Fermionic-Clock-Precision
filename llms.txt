@@ -1,0 +1,18 @@
+# Fermionic clock precision
+
+> A stationary number-conserving Gaussian fermion stream with ideal detection has optimal dimensionless nth-tick variance asymptotic to ln(n)/π². The device may change with n. The timing result compares variances in relative error. The stronger bounded additive estimate applies to counts.
+
+## Proof route
+
+- [Overview](README.md) — physical question, results, scope and units.
+- [Model](science/README.md) — finite positive rate J, finitely many channels per device, mean count m, long-run slope F and exact count variance V.
+- [Uniform variance](science/variance.md) — inf V = mF + ln(1 + m/(1+mF))/π² + O(1), shift averaging, occupation cap, matrix extension, trapezoid and fragmented spectra.
+- [Timing](science/timing.md) — typical detection, conditional kernel, distributional limit and tail control. A single orbital illustrates the finite discrepancy.
+- [Chains](science/chains.md) — observed drain jumps, serial orbital and contact thresholds. A bulk current correlator need not give the same variance.
+- [Filter inputs](science/filters.md) — prior scattering, polynomial, Jacobi synthesis and shifted-root results.
+- [Attribution](references/RELATED_WORK.md) and [bibliography](references/references.bib) — distinguish the known filled-band coefficient from uniform optimization over devices.
+
+## Learning and checks
+
+- [Educational bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md) — the determinantal process survey, a two-bin example and the road to the device thresholds.
+- [Checks](verification/README.md) — commands, expected numerical results and limitations.

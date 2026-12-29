@@ -17,7 +17,6 @@ The absolute error is bounded independently of both variables and the number of 
 
 ```math
 V(m)\ge (1-1/R)mF+\frac1{\pi^2}\log(1+m/R).
-\tag{1}
 ```
 
 With $`R=2+mF`$ the loss against the displayed envelope is at most $`1+(\log 2)/\pi^2`$. A single smoothed interval supplies the upper bound. We leave the exact finite-window optimum open.
@@ -75,11 +74,11 @@ Write $`x(u)`$ for the generalized inverse of $`x\mapsto\int_{-\infty}^x f`$ on 
 =\frac{\log(1+m/R)}{\pi^2}.
 ```
 
-This proves (1) for a single channel.
+This proves the lower bound for a single channel.
 
 ## Matrices and arbitrary rotations
 
-Sort the eigenvalues $`f_i(x)`$ of the symbol in decreasing order at each energy. For any two energies, the trace of the product is bounded above by the sum of products of equally ranked eigenvalues. Indeed the squared changes of basis form a doubly stochastic matrix, and aligned order maximizes the sum by rearrangement. At coincident energies the bound is exact. Therefore $`D(h)\ge\sum_i D_i(h)`$, with equality at zero. The scalar proof yields the same shot contribution for the sum, including when some channel masses vanish. The logarithms add to at least $`\log(1+m/R)`$ since $`\prod_i(1+m_i/R)\ge1+\sum_i m_i/R`$, where $`m_i=\int f_i`$. This proves (1) for the full class.
+Sort the eigenvalues $`f_i(x)`$ of the symbol in decreasing order at each energy. For any two energies, the trace of the product is bounded above by the sum of products of equally ranked eigenvalues. Indeed the squared changes of basis form a doubly stochastic matrix, and aligned order maximizes the sum by rearrangement. At coincident energies the bound is exact. Therefore $`D(h)\ge\sum_i D_i(h)`$, with equality at zero. The scalar proof yields the same shot contribution for the sum, including when some channel masses vanish. The logarithms add to at least $`\log(1+m/R)`$ since $`\prod_i(1+m_i/R)\ge1+\sum_i m_i/R`$, where $`m_i=\int f_i`$. This proves the lower bound for the full class.
 
 ## Attaining the envelope
 

@@ -16,3 +16,6 @@
 
 - [Educational bridge](learning/BRIDGE.md) and [30 milestones](learning/MILESTONES.md) — the determinantal process survey, a two-bin example and the road to the device thresholds.
 - [Checks](verification/README.md) — commands, expected numerical results and limitations.
+
+
+**[Overlapping intervals remove the logarithm](science/overlap.md)** — For a stationary start, averaging n overlapping n-tick durations has optimal variance of constant order in squared mean spacings. A single n-tick reading costs order log n.

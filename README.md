@@ -10,6 +10,9 @@ Start at a typical detection, count every subsequent particle and let $`T_n`$ be
 
 The infimum covers stationary, number-conserving Gaussian fermion streams of finite positive rate with finitely many observed channels per device. All logarithms are natural. A single filled band gives the familiar sine process. [Meier et al.](https://arxiv.org/abs/2601.10785v1) already identified its logarithmic fluctuations in the clock problem. Here we prove a matching **uniform lower bound**, transfer it from counts to arrival times and determine the resources needed to reach it in a wire.
 
+
+**[Overlapping intervals remove the logarithm](science/overlap.md)** — For a stationary start, averaging n overlapping n-tick durations has optimal variance of constant order in squared mean spacings. A single n-tick reading costs order log n.
+
 ## Why long-time noise is insufficient
 
 In a stationary window with mean count $`m`$, call the number variance $`V(m)`$. Its long-run slope is the Fano factor $`F`$. The [finite-window theorem](science/variance.md) at fixed $`m,F`$ gives

@@ -71,3 +71,6 @@ Set $`\mathrm{sinc}(0)=1`$. Indeed $`w`$ is the Fourier transform of $`(1-|u|)_+
 - [The chain theorem](chains.md) determines exactly how the orbital and contact budgets must grow for serial devices to attain the leading coefficient.
 
 All logarithms are natural. Stationarity is imposed at every device size before increasing the observation horizon. The optimization allows a different device at each horizon. Preparation transients, interactions, paired Gaussian fields with anomalous correlations, loss of stationarity and nonlinear timing estimators lie outside the theorem.
+
+
+**[Overlapping intervals remove the logarithm](../science/overlap.md)** — For a stationary start, averaging n overlapping n-tick durations has optimal variance of constant order in squared mean spacings. A single n-tick reading costs order log n.

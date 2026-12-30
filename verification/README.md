@@ -26,3 +26,6 @@ V=m\!\left(1-\frac{2\,\mathrm{Si}(x)}{\pi}\right)
 ```
 
 Here $`\gamma`$ is Euler's constant. These finite diagnostics check normalization, the observed current and filter reconstruction. The [uniform variance proof](../science/variance.md), [inverse-count limit](../science/timing.md) and [resource thresholds](../science/chains.md) are analytical. Polynomial root finding and monomial orthogonalization in this script need not be well conditioned at larger sizes.
+
+
+Run [the overlapping intervals remove the logarithm check](../verification/check_overlap.py) with `python3 -B verification/check_overlap.py` from the root. The example tests the formulas in [the derivation](../science/overlap.md).

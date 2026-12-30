@@ -127,3 +127,6 @@ Move the outer Chebyshev roots in M28. Bound missing transmission inside the ban
 ### M30 · [When can a wire attain the optimal clock law?](../science/chains.md#sufficiency)
 
 Rescale M29 to fixed mean count and use stability of the variance under integrated spectral error. Together with M25 and M27 this yields both directions of the resource theorem. Keep the sharper additive count criterion separate from the leading timing law and the [ideal device assumptions](../science/chains.md#device-and-resource-theorem).
+
+
+**Apply the final milestone.** Explain the two boundary terms in the inversion formula and why Palm conditioning needs separate analysis. [Check the argument](../science/overlap.md).
